@@ -1,5 +1,5 @@
 # FortiGate SSL VPN brute-force sources (password spraying)
-# Generated 2026-11-29 06:46 UTC, 220 entries.
+# Generated 2026-12-05 09:03 UTC, 221 entries.
 # Entries expire 30 days after they were last seen.
 # One IP or CIDR per line; lines starting with # are comments.
 23.159.216.164
@@ -112,6 +112,7 @@
 37.19.221.153
 37.19.221.154
 37.19.221.175
+38.211.124.121
 43.225.189.150
 45.134.142.196
 45.134.142.197
